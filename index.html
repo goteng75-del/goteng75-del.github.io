@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>오드뷰티 | 김포 구래동 피부관리 · 물광화이트닝 · 리프팅 · 두피케어</title>
+  <meta name="description" content="김포 구래동 1인 프리미엄 피부관리실 오드뷰티. 15년 경력 원장 1:1 직접 시술. 물광화이트닝, 탄력 리프팅, 속건조 수분케어, 손주름·손등흉, 두피 탈모관리, 바디 순환관리 전문.">
+  <meta name="keywords" content="김포 피부관리, 구래동 피부관리, 오드뷰티, 김포 물광화이트닝, 김포 리프팅, 구래동 피부관리실, 김포 두피관리, 김포 손주름관리, 김포 바디순환관리">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="오드뷰티 | 김포 구래동 프리미엄 1:1 피부관리">
+  <meta property="og:description" content="15년 경력 원장 1:1 맞춤 시술 · 물광화이트닝, 탄력리프팅, 속건조, 두피케어, 손주름, 바디순환. 김포 구래역 3번 출구.">
+  <meta property="og:image" content="https://goteng75-del.github.io/images/care_cover.jpg">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="1080">
+  <meta property="og:image:alt" content="오드뷰티 김포 구래동 피부관리실">
+  <meta property="og:url" content="https://goteng75-del.github.io/">
+  <meta property="og:site_name" content="오드뷰티">
+  <meta property="og:locale" content="ko_KR">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://goteng75-del.github.io/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "오드뷰티",
+    "alternateName": "ODD BEAUTY",
+    "url": "https://goteng75-del.github.io/",
+    "image": "https://goteng75-del.github.io/images/care_cover.jpg",
+    "description": "김포 구래동 15년 경력 원장 1:1 맞춤 피부관리실. 물광화이트닝, 탄력 리프팅, 속건조 수분케어, 두피 탈모관리, 손주름·손등흉 케어, 바디 순환관리 전문.",
+    "telephone": "+82-10-4202-1809",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "솔터로 22 메트로타워예미지상가 2층 250호",
+      "addressLocality": "김포시 구래동",
+      "addressRegion": "경기도",
+      "addressCountry": "KR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 37.645429,
+      "longitude": 126.630858
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "11:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    ],
+    "sameAs": [
+      "https://m.place.naver.com/place/1978522389/home",
+      "https://blog.naver.com/goteng",
+      "https://www.instagram.com/odd_beauty_lab"
+    ]
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #121110;
+      --surface: #1c1b19;
+      --surface-elevated: #242220;
+      --surface-card: #282624;
+      --border: #383430;
+      --border-gold: rgba(212, 181, 132, 0.35);
+      --gold: #d4b584;
+      --gold-light: #f0e2c8;
+      --gold-dark: #a88858;
+      --text: #f7f5f0;
+      --text-muted: #a49e96;
+      --text-dim: #7a756e;
+      --safe-bottom: env(safe-area-inset-bottom, 20px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      word-break: keep-all;
+      padding-bottom: calc(90px + var(--safe-bottom));
+    }
+
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Brand Nav */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(18, 17, 16, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-logo {
+      font-family: "Bodoni Moda", serif;
+      font-size: 20px;
+      letter-spacing: 2px;
+      color: var(--gold-light);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .brand-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      letter-spacing: 0.5px;
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      padding: 36px 0 28px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 20px;
+      border: 1px solid var(--border-gold);
+      background: rgba(212, 181, 132, 0.08);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 500;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+    .hero-title {
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.35;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+    .hero-title span {
+      color: var(--gold-light);
+    }
+    .hero-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      max-width: 440px;
+      margin: 0 auto 24px;
+    }
+
+    /* Hero Main Image */
+    .hero-media {
+      width: 100%;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.4);
+      margin-bottom: 24px;
+      position: relative;
+    }
+    .hero-media img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    .hero-media-tag {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      background: rgba(18, 17, 16, 0.85);
+      backdrop-filter: blur(8px);
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+    }
+    .hero-media-tag .tag-title {
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+    .hero-media-tag .tag-badge {
+      font-size: 11px;
+      color: var(--text-muted);
+    }
+
+    /* Quick Action Grid */
+    .action-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 32px;
+    }
+    .action-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+    .action-btn:active {
+      transform: scale(0.97);
+      background: var(--surface-elevated);
+      border-color: var(--gold);
+    }
+    .action-btn .icon {
+      font-size: 20px;
+      margin-bottom: 6px;
+    }
+
+    /* Section Headers */
+    .section {
+      padding: 36px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-title-wrap {
+      margin-bottom: 22px;
+    }
+    .section-en {
+      font-family: "Bodoni Moda", serif;
+      font-size: 12px;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+    .section-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .section-sub {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* Interactive Skin Diagnosis / Filter */
+    .filter-pills {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      scrollbar-width: none;
+    }
+    .filter-pills::-webkit-scrollbar {
+      display: none;
+    }
+    .pill {
+      flex-shrink: 0;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      background: var(--surface);
+      color: var(--text-muted);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .pill.active {
+      background: var(--gold);
+      color: #121110;
+      font-weight: 600;
+      border-color: var(--gold);
+    }
+
+    /* Program Cards */
+    .program-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      transition: all 0.25s ease;
+    }
+    .program-card.featured {
+      border-color: var(--border-gold);
+      background: linear-gradient(180deg, rgba(212, 181, 132, 0.06) 0%, var(--surface) 100%);
+    }
+    .program-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+    .program-body {
+      padding: 18px 20px;
+    }
+    .program-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+    .program-name {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .program-badge {
+      font-size: 11px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: rgba(212, 181, 132, 0.15);
+      color: var(--gold-light);
+      font-weight: 600;
+    }
+    .program-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 14px;
+    }
+    .step-list {
+      background: var(--surface-elevated);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .step-item {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .step-item:last-child {
+      margin-bottom: 0;
+    }
+    .step-num {
+      color: var(--gold);
+      font-weight: 600;
+      flex-shrink: 0;
+    }
+
+    /* Hydration Video & Photo Gallery */
+    .media-strip {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-top: 12px;
+      scrollbar-width: none;
+    }
+    .media-strip::-webkit-scrollbar {
+      display: none;
+    }
+    .strip-card {
+      flex: 0 0 132px;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface-elevated);
+    }
+    .strip-card img {
+      width: 100%;
+      height: 168px;
+      object-fit: cover;
+      display: block;
+    }
+    .strip-label {
+      padding: 6px 8px;
+      font-size: 11px;
+      color: var(--text-muted);
+      text-align: center;
+    }
+    .care-video-wrap {
+      width: 100%;
+      background: #0d0c0b;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: center;
+    }
+    .care-video-wrap img {
+      width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+    }
+
+    /* Salon Features */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .feature-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 16px;
+    }
+    .feature-icon {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: var(--gold);
+    }
+    .feature-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    .feature-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Notice & Policy */
+    .notice-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 24px;
+    }
+    .notice-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+    .notice-item:last-child {
+      margin-bottom: 0;
+    }
+    .notice-dot {
+      color: var(--gold);
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Map Box */
+    .map-box {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+    .info-list {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+    }
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .info-row:last-child {
+      border-bottom: none;
+    }
+    .info-label {
+      color: var(--text-muted);
+    }
+    .info-val {
+      font-weight: 500;
+      color: var(--text);
+      text-align: right;
+    }
+    .info-val a {
+      color: var(--gold-light);
+      text-decoration: none;
+    }
+
+    /* Bottom Fixed Reservation Bar */
+    .bottom-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(18, 17, 16, 0.94);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-top: 1px solid var(--border);
+      padding: 12px 20px calc(12px + var(--safe-bottom));
+      z-index: 200;
+    }
+    .bottom-inner {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+    }
+    .cta-btn {
+      flex: 1;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.15s;
+    }
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+    .cta-tel {
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
+      flex: 0.85;
+    }
+    .cta-reserve {
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+      color: #121110;
+      font-weight: 700;
+      flex: 1.15;
+    }
+
+    /* Prompt link for user */
+    .edit-prompt-wrap {
+      text-align: center;
+      padding: 24px 0 10px;
+    }
+    .edit-prompt-link {
+      display: inline-block;
+      padding: 8px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      color: var(--text-muted);
+      font-size: 12px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Sticky Bar -->
+  <header class="top-bar">
+    <div>
+      <div class="brand-logo">ODD BEAUTY</div>
+      <div class="brand-sub">김포 구래동 프리미엄 1:1 피부관리</div>
+    </div>
+    <a href="tel:010-4202-1809" class="brand-sub" style="color:var(--gold-light); font-weight:600; text-decoration:none;">
+      📞 010-4202-1809
+    </a>
+  </header>
+
+  <div class="container">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-badge">15년 경력 전문 원장 직접 시술 · 1:1 예약제</div>
+      <h1 class="hero-title">
+        숨어있던 피부 본연의<br>
+        <span>맑고 탄탄한 빛</span>을 깨웁니다
+      </h1>
+      <p class="hero-desc">
+        김포 구래동 오드뷰티에서 경험하는 정밀한 1:1 맞춤 케어.<br>
+        속건조부터 모공·탄력, 물광화이트닝까지 피부 컨디션에 맞춘 최적의 솔루션을 제공합니다.
+      </p>
+
+      <div class="hero-media">
+        <img src="images/care_cover.jpg" alt="오드뷰티 시술 전경">
+        <div class="hero-media-tag">
+          <div>
+            <div class="tag-title">피부 탄력 · 광채 집중 케어</div>
+            <div class="tag-badge">12월 특별 프로모션 진행 중</div>
+          </div>
+          <span style="color:var(--gold); font-size:12px;">ODD CARE</span>
+        </div>
+      </div>
+
+      <!-- Quick Actions -->
+      <div class="action-grid">
+        <a href="tel:010-4202-1809" class="action-btn">
+          <span class="icon">📞</span>
+          <span>전화 상담</span>
+        </a>
+        <a href="https://m.place.naver.com/place/1978522389/home" class="action-btn">
+          <span class="icon">📍</span>
+          <span>네이버 지도</span>
+        </a>
+        <a href="https://www.instagram.com/odd_beauty_lab" class="action-btn">
+          <span class="icon">📷</span>
+          <span>인스타그램</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Care Programs -->
+    <section class="section" id="programs">
+      <div class="section-title-wrap">
+        <div class="section-en">SIGNATURE PROGRAMS</div>
+        <h2 class="section-title">오드뷰티 시그니처 케어</h2>
+        <p class="section-sub">내 피부 고민에 맞춘 1:1 정밀 케어 프로그램을 확인해 보세요.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="filter-pills" id="pillGroup">
+        <button class="pill active" onclick="filterCare('all')">전체 보기</button>
+        <button class="pill" onclick="filterCare('scalp')">두피 · 탈모</button>
+        <button class="pill" onclick="filterCare('whitening')">물광 · 화이트닝</button>
+        <button class="pill" onclick="filterCare('lifting')">탄력 · 리프팅</button>
+        <button class="pill" onclick="filterCare('dry')">속건조 · 문제성</button>
+        <button class="pill" onclick="filterCare('special')">손주름 · 바디</button>
+      </div>
+
+      <!-- Program 1: 물광화이트닝 5단계 -->
+      <div class="program-card featured" data-cat="whitening dry">
+        <img src="images/step1.jpg" alt="물광화이트닝 케어" class="program-img">
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">물광화이트닝 5단계 케어</h3>
+            <span class="program-badge">인기 시그니처</span>
+          </div>
+          <p class="program-desc">
+            칙칙해진 안색과 속당김을 동시에 잡는 5단계 집중 솔루션. 수분 보충부터 미백 기기, 앰플 마사지와 LED 광채 진정까지 매끄럽고 투명한 피부결을 완성합니다.
+          </p>
+          <div class="step-list">
+            <div class="step-item"><span class="step-num">01</span><span>속건조 수분 집중 관리 (기기 케어)</span></div>
+            <div class="step-item"><span class="step-num">02</span><span>미백 · 탄력 기기 관리</span></div>
+            <div class="step-item"><span class="step-num">03</span><span>열감 완화 진정 앰플 도포</span></div>
+            <div class="step-item"><span class="step-num">04</span><span>수분 진정 크림 & 핸드 테크닉</span></div>
+            <div class="step-item"><span class="step-num">05</span><span>LED 광선 진정 & 광채 마무리</span></div>
+          </div>
+          <div class="media-strip">
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_1.jpg" alt="물광화이트닝 2회차"><div class="strip-label">물광화이트닝 2회차</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_2.jpg" alt="콜드샤워 글루타치온 LDM 10일후"><div class="strip-label">글루타치온 LDM 10일 후</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_3.jpg" alt="물광화이트닝 1회 직후"><div class="strip-label">물광화이트닝 1회 직후</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_4.jpg" alt="업셀 LDM 색소 안정화"><div class="strip-label">업셀 LDM 색소 안정</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_5.jpg" alt="콜드샤워 색소관리 직후"><div class="strip-label">콜드샤워·LDM 직후</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_6.jpg" alt="광대 기미 잡티 톤 개선"><div class="strip-label">광대 기미·톤 개선</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_7.jpg" alt="측면 색소 피부결 개선"><div class="strip-label">측면 피부결·톤 정돈</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/white_8.jpg" alt="볼 색소침착 완화 전후"><div class="strip-label">볼 색소침착 완화</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 2: 탄력 · 리프팅 · 주름 집중 케어 (리얼 전후 12컷) -->
+      <div class="program-card featured" data-cat="lifting">
+        <img src="images/lift_2.jpg" alt="오드뷰티 물광리프팅 전후" class="program-img" style="height:220px;object-fit:cover;">
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">탄력 · 리프팅 · 주름 집중 케어</h3>
+            <span class="program-badge">리얼 전후 12컷</span>
+          </div>
+          <p class="program-desc">
+            늘어진 나비존 모공과 깊어지는 팔자·이마·미간·눈가·입술 주름, 무너진 턱선 윤곽을 집중 케어합니다. 피부 속부터 탄력을 채워 쫀쫀한 텐션과 맑은 물광 윤기를 선사합니다.
+          </p>
+          <div class="media-strip">
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_2.jpg" alt="물광리프팅 좌측 턱선"><div class="strip-label">팔자·턱선 리프팅</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_1.jpg" alt="우측 턱선 볼륨"><div class="strip-label">측면 윤곽·탄력</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_3.jpg" alt="나비존 모공 리프팅"><div class="strip-label">나비존 모공·윤기</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_4.jpg" alt="이마 주름 탄력"><div class="strip-label">이마 탄력·결 개선</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_5.jpg" alt="정면 팔자 입가"><div class="strip-label">정면 팔자·입가</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_6.jpg" alt="볼 탄력 피부결"><div class="strip-label">볼 탄력·모공</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_7.jpg" alt="하안부 주름 탄력"><div class="strip-label">하안부·이중턱 탄력</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_8.jpg" alt="업셀 입술주름 케어"><div class="strip-label">업셀 입술주름 케어</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_9.jpg" alt="눈가 주름 리프팅"><div class="strip-label">눈가 잔주름 리프팅</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_10.jpg" alt="미간 주름 리프팅"><div class="strip-label">미간 주름 리프팅</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_11.jpg" alt="턱선 라인 개선"><div class="strip-label">턱선 라인 리프팅</div></div>
+            <div class="strip-card" style="flex:0 0 155px;"><img src="images/lift_12.jpg" alt="이마 물광 탄력"><div class="strip-label">이마 물광·탄력</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 3: 속건조 집중 수분 케어 (영상 + 4컷 사진) -->
+      <div class="program-card" data-cat="dry">
+        <div class="care-video-wrap">
+          <img src="images/dry_care.gif" alt="속건조 집중 수분 케어 하이라이트">
+        </div>
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">속건조 집중 수분 · 진정 케어</h3>
+            <span class="program-badge">장벽 회복</span>
+          </div>
+          <p class="program-desc">
+            세안 후 극심한 당김, 예민하고 붉어지는 악건조 피부를 위한 릴레이 수분 장벽 케어입니다. 진정 앰플과 초음파 수분 기기, 아로마 오일 마사지로 속부터 촉촉하고 맑은 광채를 채워 드립니다.
+          </p>
+          <div class="media-strip">
+            <div class="strip-card">
+              <img src="images/dry_1.jpg" alt="수분 초음파 케어">
+              <div class="strip-label">01 수분 기기</div>
+            </div>
+            <div class="strip-card">
+              <img src="images/dry_2.jpg" alt="진정 앰플 도포">
+              <div class="strip-label">02 앰플 도포</div>
+            </div>
+            <div class="strip-card">
+              <img src="images/dry_3.jpg" alt="수분 팩 도포">
+              <div class="strip-label">03 수분 집중 팩</div>
+            </div>
+            <div class="strip-card">
+              <img src="images/dry_4.jpg" alt="촉촉한 광채 마무리">
+              <div class="strip-label">04 맑은 광채</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 4: 손주름 & 손등흉 관리 (하이라이트 GIF + 3단계 사진) -->
+      <div class="program-card featured" data-cat="special">
+        <div class="care-video-wrap">
+          <img src="images/hand_care.gif" alt="손주름관리 손등흉관리 하이라이트">
+        </div>
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">손주름 관리 · 손등흉 케어</h3>
+            <span class="program-badge">오드뷰티 특화</span>
+          </div>
+          <p class="program-desc">
+            주름과 흉터가 남은 손등, 이젠 자신있는 손으로. 건조한 손등에 수분 젤을 채운 뒤 플라즈마 재생 케어로 거칠고 칙칙한 손결을 매끄럽고 촉촉하게 가꿔 드립니다.
+          </p>
+          <div class="media-strip">
+            <div class="strip-card" style="flex:0 0 150px;">
+              <img src="images/hand_1.jpg" alt="수분 젤 준비">
+              <div class="strip-label">01 수분 젤 도포</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 150px;">
+              <img src="images/hand_2.jpg" alt="주름 흉터 케어">
+              <div class="strip-label">02 주름·흉터 케어</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 150px;">
+              <img src="images/hand_3.jpg" alt="손등 전후 비교">
+              <div class="strip-label">03 전후 변화</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 5: 두피 관리 & 탈모 집중 케어 (리얼 전후 5컷) -->
+      <div class="program-card featured" data-cat="scalp">
+        <img src="images/scalp_4.jpg" alt="오드뷰티 두피 탈모 케어 전후" class="program-img" style="height:220px;object-fit:cover;">
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">두피 관리 · 탈모 집중 케어</h3>
+            <span class="program-badge">임상 입증 전후</span>
+          </div>
+          <p class="program-desc">
+            가르마·정수리 빈모, 헤어라인 탈모 고민을 위한 오드뷰티 맞춤 두피 케어입니다. 2~3회 집중 관리만으로 두피 환경을 정상화하고 탄탄하고 촘촘한 모근 힘을 되찾아 드립니다.
+          </p>
+          <div class="media-strip">
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/scalp_1.jpg" alt="정수리 탈모관리 3주후">
+              <div class="strip-label">정수리 3주 후</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/scalp_2.jpg" alt="가르마 탈모케어 3주후">
+              <div class="strip-label">가르마 3주 후</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/scalp_3.jpg" alt="정수리 탈모관리 2회후">
+              <div class="strip-label">정수리 2회 후</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/scalp_4.jpg" alt="헤어라인 집중 전후">
+              <div class="strip-label">헤어라인 전후</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/scalp_5.jpg" alt="측면 가르마 전후">
+              <div class="strip-label">가르마 밀도 개선</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Program 6: 바디 순환 관리 (리얼 전후 4컷) -->
+      <div class="program-card featured" data-cat="special">
+        <img src="images/body_2.jpg" alt="오드뷰티 종아리 부종 순환 관리 전후" class="program-img" style="height:220px;object-fit:cover;">
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">바디 순환 관리 (하체 부종 · 림프 색소)</h3>
+            <span class="program-badge">순환 집중 케어</span>
+          </div>
+          <p class="program-desc">
+            무거운 다리 부종과 발목 혈액순환 저하, 정체된 림프로 인한 겨드랑이 색소침착까지 케어합니다. 막힌 림프 흐름을 원활히 뚫어주어 붓기는 쏙 빠지고 피부톤까지 맑아지는 1:1 맞춤 바디 순환 테크닉입니다.
+          </p>
+          <div class="media-strip">
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/body_2.jpg" alt="종아리 붓기 순환 Before After">
+              <div class="strip-label">종아리 붓기 비포에프터</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/body_1.jpg" alt="발목 부종 순환 Before After">
+              <div class="strip-label">발목 붓기 순환 관리</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/body_3.jpg" alt="발등 혈액순환 개선">
+              <div class="strip-label">발등 혈액순환 케어</div>
+            </div>
+            <div class="strip-card" style="flex:0 0 160px;">
+              <img src="images/body_4.jpg" alt="겨드랑이 색소침착 순환관리 2회">
+              <div class="strip-label">겨드랑이 색소 2회 후</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="program-card" data-cat="special">
+        <div class="program-body">
+          <div class="program-header">
+            <h3 class="program-name">바디 순환 관리 & 두피 케어</h3>
+            <span class="program-badge">힐링 순환</span>
+          </div>
+          <p class="program-desc">
+            림프 순환을 도와 얼굴 붓기와 피로를 덜어주는 데콜테 순환 마사지와 스트레스 완화 두피 케어로 한층 더 가벼운 컨디션을 만들어 드립니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Odd Beauty -->
+    <section class="section">
+      <div class="section-title-wrap">
+        <div class="section-en">WHY ODD BEAUTY</div>
+        <h2 class="section-title">오드뷰티의 약속</h2>
+        <p class="section-sub">15년 경력 원장이 모든 고객님을 1:1로 직접 관리합니다.</p>
+      </div>
+
+      <div class="feature-grid">
+        <div class="feature-box">
+          <div class="feature-icon">✨</div>
+          <div class="feature-title">15년 경력 노하우</div>
+          <div class="feature-desc">수많은 임상 경험으로 고객님 피부 상태를 정확히 진단하고 맞춤 시술합니다.</div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🌿</div>
+          <div class="feature-title">100% 1:1 프라이빗</div>
+          <div class="feature-desc">다른 손님과 겹치지 않는 온전한 나만의 힐링 공간에서 편안하게 관리받으세요.</div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🛡️</div>
+          <div class="feature-title">철저한 위생 관리</div>
+          <div class="feature-desc">1회용 해면·장갑 사용과 시술 기구 멸균 소독을 원칙으로 청결을 지킵니다.</div>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🎁</div>
+          <div class="feature-title">12월 연말 프로모션</div>
+          <div class="feature-desc">겨울철 맞춤 탄력·물광 케어 첫 방문 및 패키지 특별 혜택을 드립니다.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservation & Notice -->
+    <section class="section">
+      <div class="section-title-wrap">
+        <div class="section-en">RESERVATION NOTICE</div>
+        <h2 class="section-title">예약 및 운영 안내</h2>
+      </div>
+
+      <div class="notice-card">
+        <div class="notice-item">
+          <span class="notice-dot">▪</span>
+          <span><strong>100% 사전 예약제:</strong> 원활한 1:1 맞춤 관리를 위해 전 일정 사전 예약으로 운영됩니다.</span>
+        </div>
+        <div class="notice-item">
+          <span class="notice-dot">▪</span>
+          <span><strong>예약금 안내:</strong> 노쇼 방지를 위해 예약금 2만 원 입금 확인 후 최종 확정됩니다.</span>
+        </div>
+        <div class="notice-item">
+          <span class="notice-dot">▪</span>
+          <span><strong>예약 변경/취소:</strong> 관리 1일 전까지 미리 연락 주시면 원활히 변경해 드립니다.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section class="section" style="border-bottom:none;">
+      <div class="section-title-wrap">
+        <div class="section-en">LOCATION & HOURS</div>
+        <h2 class="section-title">오시는 길 & 운영시간</h2>
+      </div>
+
+      <!-- Real Map Frame -->
+      <div class="map-box">
+        <iframe src="https://maps.google.com/maps?q=37.645429,126.630858&z=16&output=embed" style="width:100%;height:240px;border:0;display:block;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <a href="https://m.place.naver.com/place/1978522389/home" style="display:block;padding:12px 16px;background:var(--surface-elevated);color:var(--gold-light);text-align:center;font-size:13px;font-weight:600;text-decoration:none;border-top:1px solid var(--border);">
+          📍 네이버 지도 · 길찾기 바로 열기 →
+        </a>
+      </div>
+
+      <div class="info-list">
+        <div class="info-row">
+          <span class="info-label">주소</span>
+          <span class="info-val">경기 김포시 솔터로 22 메트로타워예미지 2층 250호</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">대중교통</span>
+          <span class="info-val">김포골드라인 구래역 3번 출구 도보 3분</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">주차</span>
+          <span class="info-val">상가 지하주차장 무료 주차 지원</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">영업시간</span>
+          <span class="info-val">평일 11:00 ~ 21:00<br>토요일 11:00 ~ 17:00 (일요일 휴무)</span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">전화 문의</span>
+          <span class="info-val"><a href="tel:010-4202-1809">010-4202-1809</a></span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">공식 채널</span>
+          <span class="info-val">
+            <a href="https://blog.naver.com/goteng">네이버 블로그</a> · 
+            <a href="https://www.instagram.com/odd_beauty_lab">인스타그램</a>
+          </span>
+        </div>
+      </div>
+
+
+    </section>
+
+  </div>
+
+  <!-- Bottom Sticky CTA Bar -->
+  <div class="bottom-bar">
+    <div class="bottom-inner">
+      <a href="tel:010-4202-1809" class="cta-btn cta-tel">
+        📞 전화 상담
+      </a>
+      <a href="https://m.place.naver.com/place/1978522389/home" class="cta-btn cta-reserve">
+        ✨ 네이버 예약 · 플레이스
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function filterCare(category) {
+      // Update pills
+      const pills = document.querySelectorAll('.pill');
+      pills.forEach(p => p.classList.remove('active'));
+      event.target.classList.add('active');
+
+      // Filter cards
+      const cards = document.querySelectorAll('.program-card');
+      cards.forEach(card => {
+        if (category === 'all') {
+          card.style.display = 'block';
+        } else {
+          const cats = card.getAttribute('data-cat') || '';
+          if (cats.includes(category)) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+        }
+      });
+    }
+  </script>
+</body>
+</html>
