@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>오드뷰티 | 김포 구래동 피부관리 · 물광화이트닝 · 리프팅 · 두피케어</title>
+  <link rel="icon" type="image/png" href="images/logo_favicon.png">
+  <link rel="apple-touch-icon" href="images/logo_favicon.png">
   <meta name="description" content="김포 구래동 1인 프리미엄 피부관리실 오드뷰티. 15년 경력 원장 1:1 직접 시술. 물광화이트닝, 탄력 리프팅, 속건조 수분케어, 손주름·손등흉, 두피 헤어라인케어, 바디 순환관리 전문.">
   <meta name="keywords" content="김포 피부관리, 구래동 피부관리, 오드뷰티, 김포 물광화이트닝, 김포 리프팅, 구래동 피부관리실, 김포 두피관리, 김포 손주름관리, 김포 바디순환관리">
   <meta property="og:type" content="website">
@@ -114,6 +116,19 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1px solid rgba(212, 181, 134, 0.45);
+      flex-shrink: 0;
     }
     .brand-logo {
       font-family: "Bodoni Moda", serif;
@@ -576,9 +591,12 @@
 
   <!-- Top Sticky Bar -->
   <header class="top-bar">
-    <div>
-      <div class="brand-logo">ODD BEAUTY</div>
-      <div class="brand-sub">김포 구래동 프리미엄 1:1 피부관리</div>
+    <div class="brand-wrap">
+      <img src="images/logo.jpg" alt="odd BEAUTY 로고" class="brand-mark">
+      <div>
+        <div class="brand-logo">odd BEAUTY</div>
+        <div class="brand-sub">김포 구래동 프리미엄 1:1 피부관리</div>
+      </div>
     </div>
     <a href="tel:010-4202-1809" class="brand-sub" style="color:var(--gold-light); font-weight:600; text-decoration:none;">
       📞 010-4202-1809
