@@ -39,12 +39,12 @@ s = re.sub(r'\n?[ \t]*<div class="edit-prompt-wrap">.*?</div>\n', '\n', s, flags
 
 # 3) head 보강 (og:image 절대주소 + og:url/canonical 등)
 if 'property="og:image" content="' + BASE not in s:
-    old_img = '<meta property="og:image" content="images/care_cover.jpg">'
+    old_img = '<meta property="og:image" content="images/hero_spa.jpg">'
     if old_img in s:
         s = s.replace(old_img,
-            '<meta property="og:image" content="' + BASE + 'images/care_cover.jpg">\n'
-            '  <meta property="og:image:width" content="1080">\n'
-            '  <meta property="og:image:height" content="1080">\n'
+            '<meta property="og:image" content="' + BASE + 'images/hero_spa.jpg">\n'
+            '  <meta property="og:image:width" content="1200">\n'
+            '  <meta property="og:image:height" content="960">\n'
             '  <meta property="og:image:alt" content="오드뷰티 김포 구래동 피부관리실">\n'
             '  <meta property="og:url" content="' + BASE + '">\n'
             '  <meta property="og:site_name" content="오드뷰티">\n'
