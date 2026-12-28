@@ -6,6 +6,7 @@
 - 검색·AI 크롤러용 절대 URL(og:url, og:image, JSON-LD url/image, canonical) 보강
 - sitemap.xml / robots.txt / .nojekyll 생성
 """
+import datetime
 import json
 import os
 import re
@@ -87,12 +88,13 @@ for f in sorted(os.listdir(si)):
 report.append("이미지 %d개 갱신" % copied)
 
 # 6) sitemap / robots / .nojekyll
+TODAY = datetime.date.today().isoformat()
 open(os.path.join(HERE, "sitemap.xml"), "w", encoding="utf-8").write(
-"""<?xml version="1.0" encoding="UTF-8"?>
+f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://goteng75-del.github.io/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>{TODAY}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>

@@ -6,11 +6,11 @@
   <title>오드뷰티 | 김포 구래동 피부관리 · 물광화이트닝 · 리프팅 · 두피케어</title>
   <link rel="icon" type="image/png" href="images/logo_favicon.png">
   <link rel="apple-touch-icon" href="images/logo_favicon.png">
-  <meta name="description" content="김포 구래동 1인 프리미엄 피부관리실 오드뷰티. 15년 경력 원장 1:1 직접 시술. 물광화이트닝, 탄력 리프팅, 속건조 수분케어, 손주름·손등흉, 두피 헤어라인케어, 바디 순환관리 전문.">
+  <meta name="description" content="김포 구래동 1인 프리미엄 피부관리실 오드뷰티. 15년 경력 원장 1:1 직접 시술. 물광화이트닝, 탄력 리프팅, 속건조 수분케어, 손주름·손등흉, 두피 헤어라인케어, 바디 순환관리 전문. 12월 한정 물광리프팅 50% 특별 혜택(~12/31) 진행 중.">
   <meta name="keywords" content="김포 피부관리, 구래동 피부관리, 오드뷰티, 김포 물광화이트닝, 김포 리프팅, 구래동 피부관리실, 김포 두피관리, 김포 손주름관리, 김포 바디순환관리">
   <meta property="og:type" content="website">
   <meta property="og:title" content="오드뷰티 | 김포 구래동 프리미엄 1:1 피부관리">
-  <meta property="og:description" content="15년 경력 원장 1:1 맞춤 시술 · 물광화이트닝, 탄력리프팅, 속건조, 두피케어, 손주름, 바디순환. 김포 구래역 3번 출구.">
+  <meta property="og:description" content="15년 경력 원장 1:1 맞춤 시술 · 물광화이트닝, 탄력리프팅, 속건조, 두피케어, 손주름, 바디순환. 김포 구래역 3번 출구. 12월 마지막 물광리프팅 50% 특별 혜택(~12/31).">
   <meta property="og:image" content="https://goteng75-del.github.io/images/hero_entrance.jpg">
   <meta property="og:image:width" content="900">
   <meta property="og:image:height" content="1600">
@@ -220,6 +220,165 @@
     .hero-media-tag .tag-badge {
       font-size: 11px;
       color: var(--text-muted);
+    }
+
+    /* Top Event Ribbon (12월 물광리프팅 50% 특별 혜택) */
+    .event-ribbon {
+      display: block;
+      padding: 11px 16px;
+      background: linear-gradient(90deg, rgba(168, 136, 88, 0.30) 0%, rgba(212, 181, 132, 0.24) 50%, rgba(168, 136, 88, 0.30) 100%);
+      border-bottom: 1px solid var(--border-gold);
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.45;
+      text-align: center;
+      text-decoration: none;
+      letter-spacing: -0.1px;
+    }
+    .event-ribbon strong {
+      color: #ffffff;
+      font-weight: 700;
+    }
+    .event-ribbon:active {
+      background: rgba(212, 181, 132, 0.34);
+    }
+
+    /* Event / News Section */
+    .news-section {
+      scroll-margin-top: 72px;
+    }
+    .news-card {
+      background: linear-gradient(180deg, rgba(212, 181, 132, 0.08) 0%, var(--surface) 42%);
+      border: 1px solid var(--border-gold);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+    }
+    .news-poster-wrap {
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+    .news-poster {
+      width: 100%;
+      display: block;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+    .news-deadline {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #121110;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+    .news-body {
+      padding: 20px;
+    }
+    .news-list {
+      list-style: none;
+      margin-bottom: 18px;
+    }
+    .news-list li {
+      position: relative;
+      padding-left: 14px;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--text-muted);
+      margin-bottom: 9px;
+    }
+    .news-list li:last-child {
+      margin-bottom: 0;
+    }
+    .news-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+    .news-list li strong {
+      color: var(--text);
+      font-weight: 700;
+    }
+    .news-compare {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+    }
+    .news-compare img {
+      width: 100%;
+      display: block;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    .news-compare-cap {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+    .news-contact {
+      background: var(--surface-elevated);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 12.5px;
+      line-height: 1.7;
+      color: var(--text-muted);
+    }
+    .news-contact a {
+      color: var(--gold-light);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .news-contact-row {
+      display: flex;
+      gap: 8px;
+    }
+    .news-contact-row .mark {
+      flex-shrink: 0;
+      width: 16px;
+      text-align: center;
+    }
+    .news-cta-row {
+      display: flex;
+      gap: 8px;
+    }
+    .news-cta {
+      flex: 1;
+      min-height: 46px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 12px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s;
+    }
+    .news-cta:active {
+      transform: scale(0.98);
+    }
+    .news-cta-kakao {
+      flex: 1.25;
+      background: #FEE500;
+      color: #191919;
+    }
+    .news-cta-tel {
+      background: var(--surface-elevated);
+      color: var(--text);
+      border: 1px solid var(--border);
     }
 
     /* Quick Action Grid */
@@ -603,6 +762,11 @@
     </a>
   </header>
 
+  <!-- 상단 이벤트 배너: 12월 마지막 물광리프팅 50% 특별 혜택 (2026-12-31 마감 후 정리) -->
+  <a href="#news" class="event-ribbon">
+    ✨ <strong>12월 마지막 물광리프팅 50% 특별 혜택</strong> · ~12/31 마감 →
+  </a>
+
   <div class="container">
 
     <!-- Hero Section -->
@@ -646,6 +810,45 @@
           <span class="icon">📷</span>
           <span>인스타그램</span>
         </a>
+      </div>
+    </section>
+
+    <!-- Event / News: 12월 마지막 물광리프팅 50% 특별 혜택 (~12/31) -->
+    <section class="section news-section" id="news">
+      <div class="section-title-wrap">
+        <div class="section-en">DECEMBER EVENT</div>
+        <h2 class="section-title">12월 마지막 물광리프팅 50% 특별 혜택 (~12/31)</h2>
+        <p class="section-sub">12월 31일(목) 마감 · 2027년 1월부터는 기존 정가로 적용</p>
+      </div>
+
+      <div class="news-card">
+        <div class="news-poster-wrap">
+          <img src="images/event_2026_12_lifting_50.jpg" alt="12월 마지막 물광리프팅 50% 할인 이벤트" class="news-poster">
+          <span class="news-deadline">~12/31 마감</span>
+        </div>
+        <div class="news-body">
+          <ul class="news-list">
+            <li>연말 모임·새해 맞이로 얼굴 탄력·광채를 챙기시려는 분들을 위한 <strong>물광리프팅 12월 한정 50% 특별 혜택</strong>이 <strong>12월 31일(목)</strong> 마무리됩니다.</li>
+            <li><strong>2027년 1월부터는 기존 정가로 적용</strong>될 예정이라, 올해 마지막 주에 편하게 들러주시면 좋습니다.</li>
+            <li><strong>15년 피부관리 경력 원장 1:1 맞춤 케어</strong> (속건조 · 탄력 · 팔자·모공 · 화이트닝 · 바디 순환 케어)</li>
+          </ul>
+
+          <div class="news-compare">
+            <img src="images/event_2026_12_lifting_before_after.jpg" alt="물광리프팅 시술 전후 비교 사진">
+          </div>
+          <div class="news-compare-cap">물광리프팅 시술 전후</div>
+
+          <div class="news-contact">
+            <div class="news-contact-row"><span class="mark">📍</span><span>김포시 솔터로 22 메트로타워예미지상가 2층 250호 (구래역 3번 출구)</span></div>
+            <div class="news-contact-row"><span class="mark">📞</span><span><a href="tel:010-4202-1809">010-4202-1809</a></span></div>
+            <div class="news-contact-row"><span class="mark">💬</span><span>카카오톡 채널 <a href="https://pf.kakao.com/_XxmxfMs" target="_blank" rel="noopener">'오드뷰티랩'</a></span></div>
+          </div>
+
+          <div class="news-cta-row">
+            <a href="https://pf.kakao.com/_XxmxfMs" class="news-cta news-cta-kakao" target="_blank" rel="noopener">💬 오드뷰티랩 상담</a>
+            <a href="tel:010-4202-1809" class="news-cta news-cta-tel">📞 전화 예약</a>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -896,8 +1099,8 @@
         </div>
         <div class="feature-box">
           <div class="feature-icon">🎁</div>
-          <div class="feature-title">12월 연말 프로모션</div>
-          <div class="feature-desc">겨울철 맞춤 탄력·물광 케어 첫 방문 및 패키지 특별 혜택을 드립니다.</div>
+          <div class="feature-title">12월 마지막 물광리프팅 50%</div>
+          <div class="feature-desc">12월 한정 50% 특별 혜택이 12월 31일(목)까지 진행됩니다. 2027년 1월부터는 기존 정가로 적용됩니다.</div>
         </div>
       </div>
     </section>
@@ -964,7 +1167,7 @@
         <div class="info-row">
           <span class="info-label">공식 채널</span>
           <span class="info-val">
-            <a href="https://pf.kakao.com/_XxmxfMs" target="_blank" rel="noopener">카카오톡 채널</a> · 
+            <a href="https://pf.kakao.com/_XxmxfMs" target="_blank" rel="noopener">카카오톡 채널 '오드뷰티랩'</a> · 
             <a href="https://blog.naver.com/goteng">네이버 블로그</a> · 
             <a href="https://www.instagram.com/odd_beauty_lab">인스타그램</a>
           </span>
